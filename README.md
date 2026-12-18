@@ -7,7 +7,7 @@ Esta página es un lanzador: al abrirla desde el ícono instalado va directo a l
 
 ## Instalar
 
-1. Abrí https://bogadomat.github.io/dogo-gym/ en Chrome.
+1. Abrí https://bogadomat.github.io/Dogo-gym/ en Chrome.
 2. Tocá **Instalar en el celular** (o ⋮ → **Instalar app** / **Agregar a la pantalla principal**).
 
 ## Archivos
