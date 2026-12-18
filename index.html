@@ -46,7 +46,8 @@
   <a class="btn sec" href="https://claude.ai/artifact/LZWrS4tKVg8fUQP9kjXv1c">Abrir Dogo Gym</a>
 
   <ol id="how">
-    <li>Tocá el menú <b>⋮</b> de Chrome.</li>
+    <li>Si ves una <b>✕</b> arriba a la izquierda, tocá <b>⋮</b> → <b>Abrir en Chrome</b> primero.</li>
+    <li>En Chrome, tocá el menú <b>⋮</b>.</li>
     <li>Elegí <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>.</li>
     <li>Confirmá. Queda con este ícono y abre tu app directo.</li>
   </ol>
@@ -56,13 +57,13 @@
 {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
   var deferred = null, btn = document.getElementById('install'), how = document.getElementById('how');
-  addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; btn.hidden = false; how.hidden = true; });
+  addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; btn.hidden = false; });
   btn.addEventListener('click', function () {
     if (!deferred) return;
     deferred.prompt();
-    deferred.userChoice.finally(function () { deferred = null; btn.hidden = true; how.hidden = false; });
+    deferred.userChoice.finally(function () { deferred = null; btn.hidden = true; });
   });
-  addEventListener('appinstalled', function () { btn.hidden = true; how.hidden = true; });
+  addEventListener('appinstalled', function () { btn.hidden = true; });
 }
 </script>
 </body>

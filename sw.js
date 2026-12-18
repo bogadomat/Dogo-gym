@@ -1,6 +1,6 @@
 // Service worker mínimo del lanzador: guarda la portada y los íconos para que abra rápido.
 // La app en sí (claude.ai) no pasa por acá.
-const CACHE = 'dogo-launcher-v1';
+const CACHE = 'dogo-launcher-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', (e) => {
